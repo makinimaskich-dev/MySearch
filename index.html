@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Search - Início</title>
+    <style>
+        /* Estilos CSS embutidos */
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: white; /* 1. Fundo Branco Puro */
+        }
+
+        .header-title {
+            font-size: 3em;
+            font-weight: bold;
+            color: #1a0dab;
+            margin-bottom: 30px;
+        }
+
+        /* O container do formulário deve ser flexível */
+        .search-form {
+            width: 90%;
+            max-width: 600px;
+            display: flex;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            border-radius: 30px;
+            overflow: hidden;
+            background-color: white;
+            border: 1px solid #ccc; /* Adicionando uma borda sutil */
+        }
+
+        .search-input {
+            flex-grow: 1;
+            padding: 15px 20px;
+            border: none;
+            outline: none;
+            font-size: 1.1em;
+        }
+
+        .search-button {
+            padding: 15px 25px;
+            background-color: #4285f4;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 1.1em;
+            transition: background-color 0.3s;
+        }
+
+        .search-button:hover {
+            background-color: #357ae8;
+        }
+
+        .quick-links {
+            margin-top: 30px;
+            display: flex;
+            gap: 20px;
+        }
+
+        .quick-links a {
+            text-decoration: none;
+            color: #5f6368;
+            font-size: 0.9em;
+            transition: color 0.3s;
+        }
+
+        .quick-links a:hover {
+            color: #1a0dab;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 class="header-title">My Search</h1>
+
+    <form action="https://www.google.com/search" method="GET" class="search-form">
+        <input 
+            type="text" 
+            name="q" 
+            class="search-input" 
+            placeholder="🔍 Digite seu termo de pesquisa aqui..."
+            aria-label="Barra de pesquisa do My Search"
+            required
+        >
+        <button type="submit" class="search-button">Pesquisar</button>
+    </form>
+
+    <div class="quick-links">
+        <a href="#">🏠 Início</a>
+        <a href="#">🔖 Favoritos</a>
+        <a href="#">📊 Histórico</a>
+        <a href="#">⚙️ Configurações</a>
+    </div>
+
+</body>
+</html>
